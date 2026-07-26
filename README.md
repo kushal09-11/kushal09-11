@@ -1,5 +1,5 @@
 # 💫 About Me:
-- 🎓 B.Tech student at Chaitanya Bharathi Institute of Technology (CBIT), Hyderabad  <br>- 📚 Currently learning Data Structures & Algorithms and Web Development  <br>- 💡 Passionate about solving problems and building real-world applications  <br>- 🚀 Actively working on projects to enhance my technical and practical skills  <br>- 📈 Continuously exploring new technologies and improving my coding abilities  
+- 🎓 B.Tech student at Chaitanya Bharathi Institute of Technology (CBIT), Hyderabad  <br>- 📚 Currently learning Data Structures & Algorithms and Generative AI with Full Stack Web Development <br>- 💡 Passionate about solving problems and building real-world applications  <br>- 🚀 Actively working on projects to enhance my technical and practical skills  <br>- 📈 Continuously exploring new technologies and improving my coding abilities  
 
 
 ## 🌐 Socials:
